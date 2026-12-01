@@ -1,0 +1,147 @@
+{
+  "module_id": "mbaec_s601",
+  "assignments": [
+    {
+      "idea_name": "BL",
+      "position": "Anfang",
+      "stab": 2,
+      "station": "Ende",
+      "manual": [],
+      "axes": {
+        "x": "+x",
+        "y": "-y",
+        "z": "-z"
+      },
+      "component_map": {
+        "N": "+N",
+        "Vy": "-Vy",
+        "Vz": "-Vz",
+        "Mx": "+Mx",
+        "My": "-My",
+        "Mz": "-Mz"
+      },
+      "sign": -1.0,
+      "node": null,
+      "node_sign": 1.0,
+      "node_factor": 1.0,
+      "node_einw": {}
+    },
+    {
+      "idea_name": "BL",
+      "position": "Ende",
+      "stab": 3,
+      "station": "Anfang",
+      "manual": [],
+      "axes": {
+        "x": "+x",
+        "y": "-y",
+        "z": "-z"
+      },
+      "component_map": {
+        "N": "+N",
+        "Vy": "-Vy",
+        "Vz": "-Vz",
+        "Mx": "+Mx",
+        "My": "-My",
+        "Mz": "-Mz"
+      },
+      "sign": 1.0,
+      "node": null,
+      "node_sign": 1.0,
+      "node_factor": 1.0,
+      "node_einw": {}
+    },
+    {
+      "idea_name": "M3",
+      "position": "Ende",
+      "stab": 5,
+      "station": "Anfang",
+      "manual": [],
+      "axes": {
+        "x": "+x",
+        "y": "-y",
+        "z": "-z"
+      },
+      "component_map": {
+        "N": "+N",
+        "Vy": "-Vy",
+        "Vz": "-Vz",
+        "Mx": "+Mx",
+        "My": "-My",
+        "Mz": "-Mz"
+      },
+      "sign": 1.0,
+      "node": null,
+      "node_sign": 1.0,
+      "node_factor": 1.0,
+      "node_einw": {}
+    }
+  ],
+  "name_pattern": "{name}",
+  "signs": {
+    "N": 1.0,
+    "Vy": 1.0,
+    "Vz": 1.0,
+    "Mx": 1.0,
+    "My": 1.0,
+    "Mz": 1.0
+  },
+  "selected_cases": [],
+  "axes": {
+    "x": "+x",
+    "y": "+y",
+    "z": "+z"
+  },
+  "component_map": {
+    "N": "+N",
+    "Vy": "+Vy",
+    "Vz": "+Vz",
+    "Mx": "+Mx",
+    "My": "+My",
+    "Mz": "+Mz"
+  },
+  "ifc_axes": {
+    "x": "+y",
+    "y": "-x",
+    "z": "+z"
+  },
+  "global_axes": {},
+  "ifc_frames": {
+    "M3": {
+      "ex": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ey": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "ez": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "confirmed": true
+    },
+    "BL": {
+      "ex": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "ey": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "ez": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "confirmed": true
+    }
+  }
+}
